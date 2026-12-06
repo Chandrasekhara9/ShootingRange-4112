@@ -1,0 +1,22 @@
+{
+  "characters": [
+    {
+      "style": "Realistic",
+      "path": "/models/combat/human-black.glb",
+      "author": "orange-juice-games; maintained by BoQsc",
+      "source": "https://github.com/BoQsc/Godot-3D-Male-Base-Mesh",
+      "originalSource": "https://orange-juice-games.itch.io/male-base-mesh",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modifications": "Black fabric and face materials, original rifle-hold pose and Walk animation, normalized height and glTF conversion.",
+      "limitations": "Low-poly realistic proportions; not photorealistic. Protective equipment and opponent weapons are original procedural additions."
+    },
+    {
+      "style": "Stylized",
+      "author": "Original sandbox procedural artwork",
+      "description": "Articulated black-outfit characters, protective accessories, procedural rifles and walking/recoil/defeat motion."
+    }
+  ],
+  "renderer": "Three.js",
+  "combat": "Fictional virtual opponents only; non-graphic effects."
+}

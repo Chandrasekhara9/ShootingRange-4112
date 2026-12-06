@@ -1,0 +1,327 @@
+[
+  {
+    "id": "luger-01",
+    "name": "Luger",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "makarov-02",
+    "name": "Makarov",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "six-shot-revolver-03",
+    "name": "Six-shot Revolver",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "silent-nail-gun-04",
+    "name": "Silent Nail Gun",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "beretta-92-05",
+    "name": "Beretta 92",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "ak47-14",
+    "name": "AK47",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope",
+      "6× scope",
+      "8× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "m4a1-15",
+    "name": "M4A1",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope",
+      "6× scope",
+      "8× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "grease-gun-m3-05",
+    "name": "Grease Gun M3",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "suomi-kp-06",
+    "name": "Suomi KP",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "double-barreled-machine-gun-10",
+    "name": "Double-barreled Machine Gun",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "pump-shotgun-07",
+    "name": "Pump Shotgun",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "scoped-rifle-08",
+    "name": "Scoped Rifle",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope",
+      "6× scope",
+      "8× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "hunting-rifle-11",
+    "name": "Hunting Rifle",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope",
+      "6× scope",
+      "8× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "lee-enfield-12",
+    "name": "Lee Enfield",
+    "optic": [
+      "Iron sights",
+      "Red dot",
+      "Holographic",
+      "2× scope",
+      "4× scope",
+      "6× scope",
+      "8× scope"
+    ],
+    "grip": [
+      "None",
+      "Vertical grip",
+      "Angled grip",
+      "Stubby grip",
+      "Bipod"
+    ],
+    "muzzle": [
+      "Standard",
+      "Suppressor",
+      "Compensator"
+    ]
+  },
+  {
+    "id": "flamethrower-15",
+    "name": "Flamethrower",
+    "optic": [
+      "Iron sights"
+    ],
+    "grip": [
+      "None"
+    ],
+    "muzzle": [
+      "Standard"
+    ]
+  }
+]
